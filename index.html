@@ -4,10 +4,659 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Project-03</title>
+        <!-- gg font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Sora:wght@100..800&display=swap"
+            rel="stylesheet"
+        />
         <!-- reset-css -->
         <link rel="stylesheet" href="./assset/css/reset.css" />
         <!-- style-css -->
         <link rel="stylesheet" href="./assset/css/style.css" />
     </head>
-    <body></body>
+    <body>
+        <!-- header -->
+        <header class="header fixed">
+            <div class="container">
+                <!-- header-top -->
+                <div class="header-top">
+                    <!-- logo -->
+                    <a href="#">
+                        <div class="logo">
+                            <span class="logo__circle"></span>
+                            <div class="branch">
+                                <span class="logo__branch">shine</span>
+                                <span class="logo__branch logo__branch--small"
+                                    >smile</span
+                                >
+                            </div>
+                        </div>
+                    </a>
+                    <!-- navbar -->
+                    <nav class="navbar">
+                        <ul class="navbar__list">
+                            <li class="navbar__list--actions">
+                                <a href="#">Home</a>
+                            </li>
+                            <li>
+                                <a href="#services">Services</a>
+                            </li>
+                            <li>
+                                <a href="#about">About</a>
+                            </li>
+                            <li>
+                                <a href="#doctor">Doctors</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <!-- action -->
+                    <div class="action">
+                        <p class="action__login">Log In</p>
+                        <div class="btn action__signup">
+                            <a href="#">Sign Up</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <!-- hero -->
+            <div class="hero">
+                <div class="container">
+                    <section class="sub-hero">
+                        <section class="text">
+                            <h1 class="text__title">
+                                Exceptional dental care for all ages.
+                            </h1>
+                            <p class="text__desc">
+                                Exceptional dental care for all ages. Your great
+                                smile begins with a great dentist.
+                            </p>
+                            <div class="text__row">
+                                <div class="btn">Book Online</div>
+                                <span class="text__row__tel"
+                                    >or call (123) 456-7890</span
+                                >
+                            </div>
+                        </section>
+                        <section class="images">
+                            <div class="images__thumb">
+                                <img src="./assset/img/dentist-1.jpg" alt="" />
+                                <img src="./assset/img/dentist-2.jpg" alt="" />
+                            </div>
+                        </section>
+                    </section>
+                </div>
+            </div>
+            <!-- services -->
+            <section class="services" id="services">
+                <div class="container">
+                    <section class="services__top">
+                        <h2 class="services__top__title">Our services</h2>
+                        <p class="services__top__desc">
+                            Exceptional dental care for all ages. Your great
+                            smile begins with a great dentist.
+                        </p>
+                    </section>
+                    <div class="services__row">
+                        <figure>
+                            <img
+                                src="./assset/img/dentist-3.jpg"
+                                alt=""
+                                class="services__row__thumb"
+                            />
+                        </figure>
+                        <div class="services__list">
+                            <section class="services__list__item">
+                                <div class="services__list__icon">
+                                    <svg
+                                        width="22"
+                                        height="24"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M20.36 2.64c-2.41-3.196-6.083-3.208-9.112-1.533a1.51 1.51 0 01-1.597-.068C8.496.246 7.291-.316 5.14.207.623 1.307 0 4.904 0 8.998c.08 3.162.5 6.305 1.256 9.37C2.118 22.017 3.904 24 5.434 24c1.53 0 1.576-1.78 1.576-3.198 0-1.601.385-6.001 3.854-6.001 2.668 0 3.47 3.6 3.47 6-.001 2.294.838 3.199 2.329 3.199 2.864 0 4.317-8.606 4.709-10.876.392-2.27 1.616-6.998-1.012-10.484z"
+                                            fill="currentColor"
+                                        />
+                                    </svg>
+                                </div>
+                                <div class="services__list__text">
+                                    <h4 class="services__list__text__title">
+                                        Oral Surgery
+                                    </h4>
+                                    <p class="services__list__text__desc">
+                                        Everything you expect and then some.
+                                        Cleanings, fillings, and x-rays.
+                                    </p>
+                                </div>
+                            </section>
+                            <section class="services__list__item">
+                                <div class="services__list__icon">
+                                    <svg
+                                        width="22"
+                                        height="24"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M20.36 2.64c-2.41-3.196-6.083-3.208-9.112-1.533a1.51 1.51 0 01-1.597-.068C8.496.246 7.291-.316 5.14.207.623 1.307 0 4.904 0 8.998c.08 3.162.5 6.305 1.256 9.37C2.118 22.017 3.904 24 5.434 24c1.53 0 1.576-1.78 1.576-3.198 0-1.601.385-6.001 3.854-6.001 2.668 0 3.47 3.6 3.47 6-.001 2.294.838 3.199 2.329 3.199 2.864 0 4.317-8.606 4.709-10.876.392-2.27 1.616-6.998-1.012-10.484z"
+                                            fill="currentColor"
+                                        />
+                                    </svg>
+                                </div>
+                                <div class="services__list__text">
+                                    <h4 class="services__list__text__title">
+                                        Wisdom Teeth Removal
+                                    </h4>
+                                    <p class="services__list__text__desc">
+                                        Everything you expect and then some.
+                                        Cleanings, fillings, and x-rays.
+                                    </p>
+                                </div>
+                            </section>
+                            <section class="services__list__item">
+                                <div class="services__list__icon">
+                                    <svg
+                                        width="22"
+                                        height="24"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M20.36 2.64c-2.41-3.196-6.083-3.208-9.112-1.533a1.51 1.51 0 01-1.597-.068C8.496.246 7.291-.316 5.14.207.623 1.307 0 4.904 0 8.998c.08 3.162.5 6.305 1.256 9.37C2.118 22.017 3.904 24 5.434 24c1.53 0 1.576-1.78 1.576-3.198 0-1.601.385-6.001 3.854-6.001 2.668 0 3.47 3.6 3.47 6-.001 2.294.838 3.199 2.329 3.199 2.864 0 4.317-8.606 4.709-10.876.392-2.27 1.616-6.998-1.012-10.484z"
+                                            fill="currentColor"
+                                        />
+                                    </svg>
+                                </div>
+                                <div class="services__list__text">
+                                    <h4 class="services__list__text__title">
+                                        Preventative Dentistry
+                                    </h4>
+                                    <p class="services__list__text__desc">
+                                        Everything you expect and then some.
+                                        Cleanings, fillings, and x-rays.
+                                    </p>
+                                </div>
+                            </section>
+                            <div class="btn services__btn">All Services</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- work -->
+            <section class="work" id="about">
+                <div class="container">
+                    <section class="work__top">
+                        <h3 class="work__top__title">How it works</h3>
+                        <p class="work__top__desc">
+                            Exceptional dental care for all ages. Your great
+                            smile begins with a great dentist.
+                        </p>
+                    </section>
+                    <section class="work__list">
+                        <!-- item-1 -->
+                        <section class="work__item">
+                            <div class="work__infor">
+                                <img src="./assset/icon/search.svg" alt="" />
+                                <h4 class="work__infor__title">
+                                    Search doctor
+                                </h4>
+                                <p class="work__infor__desc">
+                                    Search a doctor by education, qualifications
+                                    or experience-contact for inquiry.
+                                </p>
+                                <a href="#">Learn More</a>
+                            </div>
+                        </section>
+                        <!-- item-2 -->
+                        <section class="work__item">
+                            <div class="work__infor">
+                                <img
+                                    src="./assset/icon/search-user.svg"
+                                    alt=""
+                                />
+                                <h4 class="work__infor__title">
+                                    Find best doctor
+                                </h4>
+                                <p class="work__infor__desc">
+                                    Search a doctor by education, qualifications
+                                    or experience-contact for inquiry.
+                                </p>
+                                <a href="#">Learn More</a>
+                            </div>
+                        </section>
+                        <!-- item-1 -->
+                        <section class="work__item">
+                            <div class="work__infor">
+                                <img src="./assset/icon/bag.svg" alt="" />
+                                <h4 class="work__infor__title">
+                                    Get treatment
+                                </h4>
+                                <p class="work__infor__desc">
+                                    Search a doctor by education, qualifications
+                                    or experience-contact for inquiry.
+                                </p>
+                                <a href="#">Learn More</a>
+                            </div>
+                        </section>
+                    </section>
+                </div>
+            </section>
+            <!-- features -->
+            <section class="features">
+                <div class="container">
+                    <section class="features__row">
+                        <div class="features__images">
+                            <img src="./assset/img/features-1.jpg" alt="" />
+                            <img src="./assset/img/features-2.jpg" alt="" />
+                        </div>
+                        <section class="features__infor">
+                            <h3 class="freatures__infor__title">
+                                Take back your smile with shine.
+                            </h3>
+                            <p class="freatures__infor__desc">
+                                If you’re missing multiple teeth due to decay,
+                                injury, or the natural aging process, dentures
+                                might be the perfect solution.
+                            </p>
+                            <a href="#" class="btn">Learn More</a>
+                        </section>
+                    </section>
+                </div>
+            </section>
+            <!-- menber -->
+            <section class="menber" id="doctor">
+                <div class="container">
+                    <section class="menber-top">
+                        <h3 class="menber-top__title">Our virtual dentist</h3>
+                        <a href="#" class="btn">Meet our dentist</a>
+                    </section>
+                    <div class="menber-bottom">
+                        <!-- list-1 -->
+                        <article class="menber-list">
+                            <div class="menber-list__bg">
+                                <img
+                                    src="./assset/img/name-1.png"
+                                    alt=""
+                                    class="menber-list__avt"
+                                />
+                            </div>
+                            <h4 class="menber-list__name">Dr. Essence Page</h4>
+                            <p class="menber-list__scl">
+                                DDS, California - Linda University
+                            </p>
+                        </article>
+                        <!-- list-2 -->
+                        <article class="menber-list">
+                            <div class="menber-list__bg">
+                                <img
+                                    src="./assset/img/name-2.png"
+                                    alt=""
+                                    class="menber-list__avt"
+                                />
+                            </div>
+                            <h4 class="menber-list__name">Dr. Essence Page</h4>
+                            <p class="menber-list__scl">
+                                DDS, California - Linda University
+                            </p>
+                        </article>
+                        <!-- list-3 -->
+                        <article class="menber-list">
+                            <div class="menber-list__bg">
+                                <img
+                                    src="./assset/img/name-3.png"
+                                    alt=""
+                                    class="menber-list__avt"
+                                />
+                            </div>
+                            <h4 class="menber-list__name">Dr. Essence Page</h4>
+                            <p class="menber-list__scl">
+                                DDS, California - Linda University
+                            </p>
+                        </article>
+                        <!-- list-4 -->
+                        <article class="menber-list">
+                            <div class="menber-list__bg">
+                                <img
+                                    src="./assset/img/name-4.png"
+                                    alt=""
+                                    class="menber-list__avt"
+                                />
+                            </div>
+                            <h4 class="menber-list__name">Dr. Essence Page</h4>
+                            <p class="menber-list__scl">
+                                DDS, California - Linda University
+                            </p>
+                        </article>
+                    </div>
+                    <div class="menber-button">
+                        <div class="menber-button__left">
+                            <svg
+                                width="6"
+                                height="11"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M5.5.5l-5 5 5 5"
+                                    stroke="currentColor"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                        </div>
+                        <div class="menber-button__left">
+                            <svg
+                                width="6"
+                                height="11"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M5.5.5l-5 5 5 5"
+                                    stroke="currentColor"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- install -->
+            <section class="install">
+                <div class="container">
+                    <section class="install-row">
+                        <figure>
+                            <img src="./assset/img/phone.svg" alt="" />
+                        </figure>
+                        <section class="install-content">
+                            <h3 class="install-content__title">
+                                Take back your smile with dentures
+                            </h3>
+                            <p class="install-content__desc">
+                                If you’re missing multiple teeth due to decay,
+                                injury, or the natural aging process, dentures
+                                might be the perfect solution.
+                            </p>
+                            <div class="install__appstore">
+                                <a href="#">
+                                    <img
+                                        src="./assset/img/Google Play outline badge.svg"
+                                        alt=""
+                                /></a>
+                                <a href="#"
+                                    ><img
+                                        src="./assset/img/App Store outline badge.svg"
+                                        alt=""
+                                /></a>
+                            </div>
+                        </section>
+                    </section>
+                </div>
+            </section>
+            <!-- new -->
+            <section class="news">
+                <div class="container">
+                    <section class="news-row">
+                        <section class="new-left">
+                            <h3 class="new-left__title">
+                                Read Latest News & Events.
+                            </h3>
+                            <a href="#" class="new-left__more">Read All Blog</a>
+                            <div class="new-sub-row">
+                                <div class="new-sub-row__left">
+                                    <svg
+                                        width="6"
+                                        height="11"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M5.5.5l-5 5 5 5"
+                                            stroke="currentColor"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        />
+                                    </svg>
+                                </div>
+                                <div class="new-sub-row__left">
+                                    <svg
+                                        width="6"
+                                        height="11"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M5.5.5l-5 5 5 5"
+                                            stroke="currentColor"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </section>
+                        <div class="news-right">
+                            <article class="news-right__items">
+                                <figure>
+                                    <img
+                                        src="./assset/img/vaccen.jpg"
+                                        alt=""
+                                        class="news-right__thumb"
+                                    />
+                                </figure>
+                                <section class="news-body">
+                                    <h3 class="news-body__title">
+                                        Key Considerations for Regulatory
+                                        Compliant.
+                                    </h3>
+                                    <p class="news-body__desc">
+                                        It’s easy to think about medical care
+                                        from a narrow perspective. You go to the
+                                        hospital.
+                                    </p>
+                                    <a href="#" class="new-body__more"
+                                        >Learn More</a
+                                    >
+                                </section>
+                            </article>
+                            <article class="news-right__items">
+                                <figure>
+                                    <img
+                                        src="./assset/img/vaccen-1.jpg"
+                                        alt=""
+                                        class="news-right__thumb"
+                                    />
+                                </figure>
+                                <section class="news-body">
+                                    <h3 class="news-body__title">
+                                        What Is Population Health Management?
+                                    </h3>
+                                    <p class="news-body__desc">
+                                        It’s easy to think about medical care
+                                        from a narrow perspective. You go to the
+                                        hospital.
+                                    </p>
+                                    <a href="#" class="new-body__more"
+                                        >Learn More</a
+                                    >
+                                </section>
+                            </article>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <!--always  -->
+            <section class="always">
+                <div class="container">
+                    <section class="always-row">
+                        <h2 class="always-row__title">
+                            Always welcoming new patients
+                        </h2>
+                        <p class="always-row__desc">
+                            Take control of your dental health and get the
+                            personalized care you deserve. Call (541) 772-8846
+                            to schedule
+                        </p>
+                        <a href="" class="btn">Appointment</a>
+                    </section>
+                </div>
+            </section>
+        </main>
+        <!-- footer -->
+        <footer class="footer">
+            <div class="container">
+                <section class="footer-row">
+                    <!-- coulumn-1 -->
+                    <div class="footer-coloum">
+                        <!-- logo -->
+                        <div class="footer-logo">
+                            <a href="#">
+                                <span class="footer-logo__circle"></span>
+                                <div class="footer-branch">
+                                    <span class="footer-branch--big">shine</span>
+                                    <span class="footer-branch--small">smile</span>
+                                </div>
+                            </a>
+                        </div>
+                        <p class="footer-row__desc">
+                            Exceptional dental care for all ages. Your great
+                            smile begins with a great dentist.
+                        </p>
+                    </div>
+                    <!-- coulumn-2 -->
+                    <div class="footer-coloum">
+                        <h3 class="footer-column__title">Support</h3>
+                        <ul class="footer-column__list">
+                            <li>
+                                <a href="#" class="footer-column-item"
+                                    >Help center</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#" class="footer-column-item"
+                                    >Account information</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#" class="footer-column-item">About</a>
+                            </li>
+                            <li>
+                                <a href="#" class="footer-column-item"
+                                    >Contact us</a
+                                >
+                            </li>
+                        </ul>
+
+                        <h3 class="footer-column__title">Support</h3>
+                        <ul class="footer-column__list">
+                            <li>
+                                <a href="#" class="footer-column-item"
+                                    >Help center</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#" class="footer-column-item"
+                                    >Account information</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- coulumn-3 -->
+                    <div class="footer-coloum">
+                        <h3 class="footer-column__title">Support</h3>
+                        <ul class="footer-column__list">
+                            <li>
+                                <a href="#" class="footer-column-item"
+                                    >Help center</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#" class="footer-column-item"
+                                    >Account information</a
+                                >
+                            </li>
+                        </ul>
+
+                        <h3 class="footer-column__title">Support</h3>
+                        <ul class="footer-column__list">
+                            <li>
+                                <a href="#" class="footer-column-item"
+                                    >Help center</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- coulumn-4 -->
+                    <div class="footer-coloum">
+                        <h3 class="footer-column__title">Stay In Touch</h3>
+                        <div class="footer-social">
+                            <a href="#" class="footer-social__icon">
+                                <svg
+                                    width="6"
+                                    height="12"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M3.99 11.936V6.03h1.775L6 3.952H3.99l.003-1.04c0-.543.055-.833.885-.833h1.11V0H4.212C2.08 0 1.33 1.008 1.33 2.704v1.248H0V6.03h1.33v5.821a8.71 8.71 0 002.66.084z"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+                            </a>
+                            <a href="#" class="footer-social__icon">
+                                <svg
+                                    width="16"
+                                    height="12"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M16 1.42a7.29 7.29 0 01-1.89.479c.68-.375 1.199-.964 1.443-1.674a6.896 6.896 0 01-2.08.733A3.42 3.42 0 0011.077 0C9.261 0 7.799 1.36 7.799 3.029c0 .24.022.47.076.69-2.727-.123-5.14-1.33-6.761-3.167a2.872 2.872 0 00-.449 1.53c0 1.05.585 1.979 1.457 2.517A3.449 3.449 0 01.64 4.226v.033c0 1.471 1.137 2.694 2.628 2.975-.267.068-.558.1-.86.1-.21 0-.422-.011-.621-.052.425 1.2 1.631 2.08 3.065 2.11a6.948 6.948 0 01-4.067 1.29c-.269 0-.527-.01-.785-.04C1.453 11.505 3.175 12 5.032 12c6.036 0 9.336-4.615 9.336-8.616 0-.134-.005-.263-.012-.391A6.29 6.29 0 0016 1.42z"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+                            </a>
+                            <a href="#" class="footer-social__icon">
+                                <svg
+                                    width="13"
+                                    height="12"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M0 1.394c0-.404.146-.737.44-1C.731.13 1.112 0 1.58 0c.46 0 .832.13 1.117.388.293.267.44.614.44 1.042 0 .388-.143.711-.428.97-.292.267-.677.4-1.154.4h-.013c-.46 0-.832-.133-1.116-.4A1.32 1.32 0 010 1.394zM.163 12V3.903H2.95V12H.163zm4.33 0h2.785V7.479c0-.283.033-.501.1-.655.117-.275.295-.507.534-.697.238-.19.537-.285.897-.285.937 0 1.405.61 1.405 1.83V12H13V7.358c0-1.196-.293-2.103-.878-2.722-.586-.618-1.36-.927-2.322-.927-1.079 0-1.92.449-2.522 1.346v.024h-.013l.013-.024V3.903H4.492c.017.259.025 1.063.025 2.412 0 1.35-.008 3.245-.025 5.685z"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+                            </a>
+                        </div>
+                        <h3 class="footer-column__title">Subscribe</h3>
+                        <p class="footer-column-desc">
+                            Subscribe our newsletter for the latest update of
+                            Dental care
+                        </p>
+                        <form action="">
+                            <input
+                            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$"
+                                class="footer__input"
+                                type="email"
+                                name="email"
+                                id="email"
+                                placeholder="Enter your email..."
+                            />
+                            <button type="submit" class=" btn footer-btn">Subscribe</button>
+                        </form>
+                    </div>
+                </section>
+                <div class="footer-bottom">
+                    <p class="footer-bottom__desc">2021 GDN. Copyright and All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </body>
 </html>
